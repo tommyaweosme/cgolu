@@ -1,4 +1,11 @@
 <body style="background-color:blue;color:white;">
 	<h1>cgolu</h1>
-	conways game of life ultimate
+	<i>conways game of life ultimate</i><br>
+	<canvas id="canvas" width=500 height=500></canvas>
 </body>
+<script>
+	const c = document.getElementById("canvas");
+	const ctx = c.getContext("2d");
+	ctx.fillStyle = "black";
+ ctx.fillRect(0,0,500,500);
+</script>
